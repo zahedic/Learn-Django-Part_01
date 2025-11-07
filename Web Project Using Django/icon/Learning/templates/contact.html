@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICON COMPUTER TECHNOLOGY | Contact</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Static CSS -->
+    <link rel="stylesheet" href="{% static 'css/contact.css' %}">
+</head>
+
+<body>
+    <!-- ===== Header Section ===== -->
+    <header>
+        <div class="container">
+            <h1 class="logo">
+                <i class="fa-solid fa-computer"></i> ICON COMPUTER TECHNOLOGY
+            </h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="{% url 'home' %}">Home</a></li>
+                    <li><a href="{% url 'about' %}">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="{% url 'contact' %}" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== Page Title ===== -->
+    <section class="page-title">
+        <h2>Contact Page</h2>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section class="contact-section">
+        <div class="contact-box">
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h3>Our Office</h3>
+                <p><strong>Address:</strong> Aman Bazar, Hathazari, Chittagong, Bangladesh</p>
+                <p><strong>Phone:</strong> 01975-625504</p>
+                <p><strong>Email:</strong> zahedict@gmail.com</p>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h3>Send us a Message</h3>
+                <form method="POST">
+                    {% csrf_token %}
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="5" placeholder="Your Message..." required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>&copy; 2025 ICON COMPUTER TECHNOLOGY | All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

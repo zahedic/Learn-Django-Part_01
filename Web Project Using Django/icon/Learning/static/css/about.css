@@ -1,0 +1,147 @@
+/* ===== Global ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f0f6fb;
+  color: #333;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #007acc;
+  color: white;
+  padding: 25px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.logo {
+  font-size: 1.6em;
+  font-weight: 600;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffe600;
+}
+
+/* ===== About Section ===== */
+.about-section {
+  padding: 80px 0;
+}
+
+.about-wrapper {
+  max-width: 1200px;
+  margin: 50px auto; /* এখানে চারদিকে সুন্দর মার্জিন */
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 60px 70px; /* ভিতরের স্পেস বাড়ানো হয়েছে */
+}
+
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.about-content {
+  flex: 2;
+}
+
+.about-content h2,
+.about-content h3 {
+  color: #007acc;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.about-content p {
+  line-height: 1.8;
+  font-size: 1.05rem;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.service-list,
+.course-list,
+.free-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 20px 0;
+}
+
+.service-list li,
+.course-list li,
+.free-list li {
+  background: #e6f4f9;
+  margin: 8px 0;
+  padding: 12px 18px;
+  border-left: 5px solid #007acc;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.service-list li:hover,
+.course-list li:hover,
+.free-list li:hover {
+  background: #d4eefc;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #004a7c;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.95rem;
+  margin-top: 80px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .about-wrapper {
+    padding: 40px 25px;
+    margin: 30px 15px;
+  }
+
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content p {
+    text-align: center;
+  }
+}
